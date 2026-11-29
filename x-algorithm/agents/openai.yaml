@@ -1,0 +1,4 @@
+interface:
+  display_name: "X Algorithm"
+  short_description: "Write X posts grounded in the open-source ranker's weights"
+  default_prompt: "Use $x-algorithm to review this X post draft against what the For You ranker rewards and penalises."
