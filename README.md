@@ -1,6 +1,6 @@
-# Claude skills
+# Agent skills
 
-Agent Skills I've written and use in production with Claude Code and Codex.
+Agent Skills I've written and use in production with Claude Code and OpenAI Codex. They use the open `SKILL.md` format, so the same folder works in both.
 
 ## x-algorithm
 
@@ -10,7 +10,7 @@ Write and review X posts using what X's open-source For You ranker actually rewa
 - A freshness checker ([scripts/check_freshness.py](x-algorithm/scripts/check_freshness.py)) compares the snapshot with X's latest commit and prints any ranking weight that has changed. X changes this code almost daily, so the skill tells the agent to run the check first.
 - It gives a ten-step writing procedure, a pre-publish check, and corrections for common myths (Premium reach multipliers, "link in the first reply", hashtags, 2023-era reply weights, threads being boosted).
 
-Install: copy `x-algorithm/` into your skills directory (for example `~/.claude/skills/`). Claude loads it when you ask it to write or review an X post.
+Install: copy or symlink `x-algorithm/` into your agent's skills directory: `~/.claude/skills/` for Claude Code, `~/.codex/skills/` for Codex. The agent loads it when you ask it to write or review an X post. `agents/openai.yaml` gives Codex its display name and default prompt.
 
 ```bash
 python3 x-algorithm/scripts/check_freshness.py   # exit 0 current, 2 stale, 3 unverified, 1 offline
