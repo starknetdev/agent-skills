@@ -16,9 +16,8 @@ files uses the GitHub API and picks up `GITHUB_TOKEN`, `GH_TOKEN` or
 `gh auth token` when available. Without one it may be rate-limited; it then
 exits 3: the weights it prints are current, the rest is unverified.
 
-The repository's weekly workflow (`.github/workflows/freshness.yml`) runs the
-same check and opens or updates an issue titled "x-algorithm skill: upstream
-ranking code changed" when it exits 2. That issue is the cue to refresh.
+Run it on a schedule (cron or CI, weekly is enough). Exit 2 is the cue to
+refresh; exit 0 means nothing the skill quotes has changed.
 
 ## Files to re-read
 

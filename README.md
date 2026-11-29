@@ -17,6 +17,4 @@ python3 x-algorithm/scripts/check_freshness.py   # exit 0 current, 2 stale, 3 un
 python3 -m unittest discover x-algorithm/scripts # tests
 ```
 
-A weekly GitHub workflow runs the checker and opens an issue when X's ranking code changes something the skill depends on.
-
 Snapshot: `xai-org/x-algorithm` at `52d4598` (25 Nov 2026).
